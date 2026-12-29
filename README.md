@@ -8,7 +8,7 @@
 
 `Python` `JavaScript` `RapidOCR`
 
-[打开模型档案库](https://gunpla.yjyxajlxw.cn/) · [查看源码](https://github.com/ZBH1145141919810/WebExplore) · [反馈问题](https://github.com/ZBH1145141919810/WebExplore/issues)
+[打开模型档案库](https://gunpla.yjyxajlxw.cn/) · [本地运行](https://github.com/ZBH1145141919810/WebExplore#启动方式) · [查看源码](https://github.com/ZBH1145141919810/WebExplore) · [反馈问题](https://github.com/ZBH1145141919810/WebExplore/issues)
 
 ## <img src="https://raw.githubusercontent.com/ZBH1145141919810/UniversityConnection/1d655e4b9f7beee9585aca17ab0ac47ba59de152/campus-connect-windows/src/renderer/assets/app-icon-64.png" alt="" width="30" height="30" align="absmiddle"> 校园网连接
 
